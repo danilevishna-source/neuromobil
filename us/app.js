@@ -2,21 +2,21 @@
   const copy = {
     ru: {
       brand: 'НЕЙРОМОБИЛЬ', tagline: 'ИДЕИ. НЕЙРОСЕТИ. ТВОРЧЕСТВО.', intro: 'Твой маршрут в мир нейро.',
-      hero: 'Из идеи — в историю', image: 'Марина в новогоднем мятном кабриолете с подарками',
+      hero: 'Из идеи — в историю', image: 'Фирменный мятный кабриолет НЕЙРОМОБИЛЬ',
       heading: 'ВЫБЕРИ СВОЙ МАРШРУТ', routes: 'Обучение, контент на заказ и портфолио',
-      date: 'СТАРТ 7 ДЕКАБРЯ', course: 'Мастер-класс по созданию нейро-контента с телефона',
+      date: 'СТАРТ 18 ЯНВАРЯ', course: 'Мастер-класс по созданию нейро-контента с телефона',
       courseDescription: '10 дней. Только телефон. Доступ навсегда. Жми чтобы зарегистрироваться', notice: '',
       content: 'Контент на заказ', contentDescription: 'Мультфильмы, реализм, фентези - оживим твою историю в любом жанре',
       portfolio: 'Портфолио', portfolioDescription: 'Истории, которые уже случились',
       contact: 'СВЯЗАТЬСЯ', whatsapp: 'Написать в WhatsApp', telegram: 'Написать в Telegram',
       footer: 'БОЛЬШИЕ ИДЕИ НАЧИНАЮТСЯ С ТЕБЯ', language: 'Выбор языка',
-      description: 'НЕЙРОМОБИЛЬ: мастер-класс по созданию нейро-контента с телефона, контент на заказ и портфолио. Старт мастер-класса — 7 декабря.'
+      description: 'НЕЙРОМОБИЛЬ: мастер-класс по созданию нейро-контента с телефона, контент на заказ и портфолио. Старт мастер-класса — 18 января.'
     },
     en: {
       brand: 'NEUROMOBIL', tagline: 'IDEAS. AI. CREATIVITY.', intro: 'Your route into the world of AI.',
-      hero: 'From an idea to a story', image: 'Marina in a festive mint convertible with gifts',
+      hero: 'From an idea to a story', image: 'NEUROMOBIL mint convertible',
       heading: 'LET’S CREATE YOUR STORY', routes: 'Custom content, portfolio and training',
-      date: 'STARTS DECEMBER 7', course: 'Masterclass: create AI content on your phone',
+      date: 'STARTS JANUARY 18', course: 'Masterclass: create AI content on your phone',
       courseDescription: '10 days. Just your phone. Lifetime access. Tap to sign up.',
       notice: 'The masterclass is in Russian. Our AI cartoon guide is available in English below.',
       guideLanguage: 'ENGLISH GUIDE · $20', guide: 'Get the guide: Your First AI Cartoon',
@@ -29,9 +29,9 @@
     },
     es: {
       brand: 'NEUROMOBIL', tagline: 'IDEAS. IA. CREATIVIDAD.', intro: 'Tu ruta al mundo de la IA.',
-      hero: 'De una idea a una historia', image: 'Marina en un descapotable verde menta navideño con regalos',
+      hero: 'De una idea a una historia', image: 'Descapotable verde menta de NEUROMOBIL',
       heading: 'CREEMOS TU HISTORIA', routes: 'Contenido a medida, portafolio y formación',
-      date: 'INICIO: 7 DE DICIEMBRE', course: 'Clase magistral: crea contenido con IA desde tu móvil',
+      date: 'INICIO: 18 DE ENERO', course: 'Clase magistral: crea contenido con IA desde tu móvil',
       courseDescription: '10 días. Solo tu móvil. Acceso de por vida. Pulsa para inscribirte.',
       notice: 'La clase magistral se imparte en ruso. Nuestra guía de animación con IA ya está disponible en inglés más abajo.',
       guideLanguage: 'GUÍA EN INGLÉS · 20 USD', guide: 'Compra la guía: Tu primera animación con IA',
@@ -65,7 +65,6 @@
     setText('.routes .section-heading span', text.heading);
     select('.routes').setAttribute('aria-label', text.routes);
     setLabel('.tag', text.date);
-    setText('.season-label', { ru: 'Новогодний поток', en: 'Holiday edition', es: 'Edición navideña' }[language]);
     setText('#intensive .card-title', text.course);
     setText('#intensive .card-description', text.courseDescription);
     setText('.course-language', text.notice);

@@ -66,7 +66,7 @@ h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.06;letter-spacing
 .prog .head p{max-width:520px;font-size:18px;color:var(--muted)}
 .days{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
 .day{position:relative;background:#fff;border-radius:40px;padding:38px 40px 40px;box-shadow:var(--lift)}
-.d1{grid-column:span 4}.d2{grid-column:span 8;background:var(--mint)}.d3{grid-column:span 7}.d4{grid-column:span 5;background:var(--mint-l)}
+.d1{grid-column:span 5}.d2{grid-column:span 7;background:var(--mint)}.d3{grid-column:span 7}.d4{grid-column:span 5;background:var(--mint-l)}
 .badge{display:inline-grid;place-items:center;min-width:52px;height:52px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;font:700 18px/1 var(--head);margin-bottom:22px;box-shadow:0 2px 0 rgba(255,255,255,.25) inset,0 -4px 8px rgba(0,0,0,.4) inset,0 10px 16px -8px rgba(0,0,0,.5)}
 .day h3{font-size:clamp(21px,2.3vw,28px);line-height:1.18;margin-bottom:22px;letter-spacing:-.02em}
 .dots{list-style:none;display:grid;gap:11px}
